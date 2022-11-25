@@ -8,11 +8,16 @@ npm
  
  https://cli.vuejs.org/guide/installation.html
 
-## Sugerowane oprogramowanie
+## Sugerowane oprogramowanie do dziłania z projktem
 
 visual studio code
 
 rozszerzenia:
+ * Code Spell Checker
+ * Polish -  Code Spell Checker
+ * Document This
+ * Vetur
+ * Preetier
 
 ## Uruchomienie aplikacji:
 * git clone [link]
