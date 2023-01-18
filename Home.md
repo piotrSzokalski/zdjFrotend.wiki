@@ -20,7 +20,7 @@ rozszerzenia:
  * Preetier
 
 ## Uruchomienie aplikacji:
-* git clone [link]
+* git clone [link] bądź sciągnięcie pliku ZPI projektu (git clone wymaga oprogramowania git https://git-scm.com/downloads)
 * przejście do folderu projetku
 * npm install - do instalacji zależności
 * npm run serve - do odpalenia servera
