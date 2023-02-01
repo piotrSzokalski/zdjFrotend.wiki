@@ -26,6 +26,19 @@ rozszerzenia:
 * npm run serve - do odpalenia servera
 * przejście do podanego przez poprzeniom komęde adresu w przeglądarce domyślnie "localhost:8080"
 
+
+## Zmiana url do połączenia z api zdjęć:
+* przejście do lokalizacji folderu
+* przy użyciu edytora tekstowego otwórz plik zdjFrotend\src\const\photoAPI.ts
+* zmień text pomiędzy nawiasami w 1 lini na adres api zdjęć
+
+![image](https://user-images.githubusercontent.com/101019797/215915569-c93b715a-a4da-472a-8a80-d9d267b75f37.png)
+* zapisz plik
+
+
+
+
+
  
 
 
