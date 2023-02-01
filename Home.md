@@ -8,7 +8,7 @@ Node.js
  
  https://cli.vuejs.org/guide/installation.html
 
-## Sugerowane oprogramowanie do dziłania z projktem
+## Sugerowane oprogramowanie do działania z projektem
 
 visual studio code
 
@@ -20,17 +20,17 @@ rozszerzenia:
  * Preetier
 
 ## Uruchomienie aplikacji:
-* git clone [link] bądź sciągnięcie pliku ZPI projektu (git clone wymaga oprogramowania git https://git-scm.com/downloads)
-* przejście do folderu projetku
+* git clone [link] bądź pobranie pliku ZPI projektu (git clone wymaga oprogramowania git https://git-scm.com/downloads)
+* przejście do folderu projektu
 * npm install - do instalacji zależności
 * npm run serve - do odpalenia servera
-* przejście do podanego przez poprzeniom komęde adresu w przeglądarce domyślnie "localhost:8080"
+* przejście w przeglądarce do podanego przez poprzedniom komęde adresu domyślnie "localhost:8080"
 
 
 ## Zmiana url do połączenia z api zdjęć:
 * przejście do lokalizacji folderu
 * przy użyciu edytora tekstowego otwórz plik zdjFrotend\src\const\photoAPI.ts
-* zmień text pomiędzy nawiasami w 1 lini na adres api zdjęć
+* zmień tekst pomiędzy nawiasami w 1 lini na adres api zdjęć
 
 ![image](https://user-images.githubusercontent.com/101019797/215915569-c93b715a-a4da-472a-8a80-d9d267b75f37.png)
 * zapisz plik
