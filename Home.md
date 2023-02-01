@@ -25,6 +25,7 @@ rozszerzenia:
 * npm install - do instalacji zależności
 * npm run serve - do odpalenia servera
 * przejście w przeglądarce do podanego przez poprzedniom komęde adresu domyślnie "localhost:8080"
+![image](https://user-images.githubusercontent.com/101019797/215918958-4227be26-5cc0-4308-b93c-dbb309f97575.png)
 
 
 ## Zmiana url do połączenia z api zdjęć:
